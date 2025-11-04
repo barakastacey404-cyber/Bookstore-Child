@@ -1,0 +1,134 @@
+/*
+Theme Name: Twenty Twenty-Four Child
+Theme URI: https://example.com/
+Description: Child theme for Twenty Twenty-Four – Book CPT + WooCommerce integration (Booktitle, Author, ISBN, Price)
+Author: Your Name
+Template: twentytwentyfour
+Version: 1.0
+*/
+
+/* --------------------------------------------
+   ✅ GENERAL STYLING
+--------------------------------------------- */
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* --------------------------------------------
+     ✅ BOOK DETAILS SECTION
+  --------------------------------------------- */
+  .book-info {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .book-info:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .book-info h2 {
+    color: #222;
+    margin-top: 0;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+  
+  .book-info p {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .book-info strong {
+    color: #0073aa;
+  }
+  
+  /* --------------------------------------------
+     ✅ BUY WITH STRIPE BUTTON
+  --------------------------------------------- */
+  a.button.buy-with-stripe {
+    display: inline-block;
+    background: #0073aa;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    margin-top: 15px;
+  }
+  
+  a.button.buy-with-stripe:hover {
+    background: #005f8d;
+  }
+  
+  /* --------------------------------------------
+     ✅ CART AND CHECKOUT PAGE STYLING
+  --------------------------------------------- */
+  .woocommerce-cart table.shop_table,
+  .woocommerce-checkout form.checkout {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .woocommerce a.button.alt,
+  .woocommerce button.button.alt {
+    background: #0073aa !important;
+    color: #fff !important;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+  }
+  
+  .woocommerce a.button.alt:hover,
+  .woocommerce button.button.alt:hover {
+    background: #005f8d !important;
+  }
+  
+  /* --------------------------------------------
+     ✅ HEADINGS & TEXT REFINEMENT
+  --------------------------------------------- */
+  h1, h2, h3, h4, h5 {
+    font-weight: 600;
+    color: #111;
+  }
+  
+  p {
+    color: #333;
+    font-size: 1rem;
+  }
+  
+  /* --------------------------------------------
+     ✅ RESPONSIVE DESIGN
+  --------------------------------------------- */
+  @media (max-width: 768px) {
+    .book-info {
+      padding: 15px;
+    }
+  
+    .book-info h2 {
+      font-size: 1.5rem;
+    }
+  
+    a.button.buy-with-stripe {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .woocommerce-cart table.shop_table,
+    .woocommerce-checkout form.checkout {
+      padding: 15px;
+    }
+  }
+  
